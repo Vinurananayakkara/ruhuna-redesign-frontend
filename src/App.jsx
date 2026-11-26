@@ -23,7 +23,7 @@ const stories = [
     tag: 'UNIVERSITY NEWS', date: 'CAMPUS HIGHLIGHTS',
     title: 'A community built on knowledge and possibility',
     desc: 'Discover university milestones, academic initiatives and the people shaping our community.',
-    image: '/images/campus-event.jpg'
+    image: '/images/uor20.jpg'
   },
   {
     tag: 'CAMPUS LIFE', date: 'STUDENT EXPERIENCE',
@@ -35,7 +35,7 @@ const stories = [
     tag: 'OUR UNIVERSITY', date: 'WELLAMADAMA',
     title: 'A beautiful campus beside the southern coast',
     desc: 'Explore the places, people and learning environments that make Ruhuna distinctive.',
-    image: '/images/1.jpeg'
+    image: '/images/ruhuna-campus.jpg'
   }
 ]
 
@@ -140,7 +140,7 @@ function App() {
             <div className="intro-visual reveal">
               <div className="section-label"><span/> A LEGACY OF LEARNING</div>
               <div className="intro-photo">
-                <img src="/images/ruhuna-campus1.jpg" alt="Aerial view of the University of Ruhuna campus"/>
+                <img src="/images/uor21.jpeg" alt="Aerial view of the University of Ruhuna campus"/>
                 <div className="photo-tag">WELLAMADAMA · MATARA</div>
               </div>
               <div className="outline-number">1978</div>
@@ -200,8 +200,8 @@ function App() {
         <section className="tagore-section section">
           <div className="container tagore-grid">
             <div className="tagore-portrait reveal">
-              <div className="portrait-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Rabindranath_Tagore.jpg" alt="Portrait of Rabindranath Tagore"/></div>
-              <span className="portrait-caption">RABINDRANATH TAGORE · 1861–1941</span>
+              <div className="portrait-frame"><img src="/images/campus-event.jpg" alt="Image of Rabindranath Tagore Memorial"/></div>
+              <span className="portrait-caption">RABINDRANATH TAGORE MEMORIAL AUDITORIUM</span>
             </div>
             <div className="tagore-copy reveal">
               <div className="section-label"><span/> A THOUGHT THAT INSPIRES</div>
